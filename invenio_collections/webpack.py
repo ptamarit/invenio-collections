@@ -27,7 +27,7 @@ theme = WebpackThemeBundle(
                 "react-i18next": "^11.11.0",
                 "react-invenio-forms": "^5.0.0",
                 "semantic-ui-css": "^2.5.0",
-                "semantic-ui-react": "^3.0.0-beta.2",
+                "semantic-ui-react": "npm:react-fomantic-ui@^3.0.0",
                 "yup": "^0.32.11",
             },
             aliases={
